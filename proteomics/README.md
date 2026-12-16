@@ -19,6 +19,7 @@ Mass spectrometry-based bottom-up proteomics, from raw MS files and search-engin
 | ptm-analysis | PTM site localization (FLR), protein-level adjustment (MSstatsPTM), kinase-activity inference |
 | dia-analysis | DIA-NN peak-group scoring, library-free vs predicted-library, q-value contexts (run vs global) |
 | spectral-libraries | DDA/chromatogram/predicted libraries (Koina/Prosit/AlphaPeptDeep), RT/CCS calibration |
+| complex-annotation | Curated protein complexes (Complex Portal + EpiFactors + manual list, MARCS method) for IP-MS hits; CC BY-NC-SA 4.0 |
 
 ## Method Selection
 

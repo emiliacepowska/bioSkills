@@ -1,0 +1,861 @@
+Complex,Member identifier,Gene label,Source
+40S Ribosomal subunit,FAU,FAU,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS10,RPS10/RPS10-NUDT3,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS11,RPS11,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS12,RPS12,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS13,RPS13,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS14,RPS14,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS15,RPS15,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS15A,RPS15A,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS16,RPS16,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS17,RPS17,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS18,RPS18,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS19,RPS19,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS2,RPS2,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS20,RPS20,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS23,RPS23,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS24,RPS24,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS25,RPS25,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS27A,RPS27A,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS28,RPS28,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS29,RPS29,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS3,RPS3,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS3A,RPS3A,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS4X,RPS4X,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS5,RPS5,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS6,RPS6,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS7,RPS7,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS8,RPS8,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS9,RPS9,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPSA,RPSA,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS21,,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS26,,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS27,,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS27L,,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS4Y1,,"uniprot_search:""40S Ribosomal"""
+40S Ribosomal subunit,RPS4Y2,,"uniprot_search:""40S Ribosomal"""
+5FMC,Las1l,LAS1L,doi:10.1074/mcp.M112.017194
+5FMC,Pelp1,PELP1,doi:10.1074/mcp.M112.017194
+5FMC,Senp3,SENP3,doi:10.1074/mcp.M112.017194
+5FMC,Tex10,TEX10,doi:10.1074/mcp.M112.017194
+5FMC,Wdr18,WDR18,doi:10.1074/mcp.M112.017194
+60S Ribosomal subunit,RPL10,RPL10,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL10A,RPL10A,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL11,RPL11,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL12,RPL12,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL13,RPL13,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL13A,RPL13A,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL14,RPL14,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL15,RPL15,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL17,RPL17/RPL17-C18orf32,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL18,RPL18,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL18A,RPL18A,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL19,RPL19,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL21,RPL21,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL22,RPL22,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL23,RPL23,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL23A,RPL23A,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL24,RPL24,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL26,RPL26/RPL26L1,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL27,RPL27,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL27A,RPL27A,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL28,RPL28,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL29,RPL29,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL3,RPL3,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL30,RPL30,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL31,RPL31,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL32,RPL32,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL34,RPL34,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL35,RPL35,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL35A,RPL35A,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL36,RPL36,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL36A,RPL36A/RPL36AL,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL37A,RPL37A,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL38,RPL38,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL39,RPL39,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL4,RPL4,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL5,RPL5,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL6,RPL6,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL7,RPL7,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL7A,RPL7A,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL7L1,RPL7L1,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL8,RPL8,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPLP0,RPLP0,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,UBA52,UBA52,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RIOX1,,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RIOX2,,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL10L,,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL37,,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL39L,,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL3L,,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL41,,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL9,,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL9P7,,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL9P8,,"uniprot_search:""60S Ribosomal"""
+60S Ribosomal subunit,RPL9P9,,"uniprot_search:""60S Ribosomal"""
+AP-2 dimers,TFAP2A,TFAP2A (1),doi:10.1126/science.1998122
+AP-2 dimers,TFAP2A,TFAP2A (2),doi:10.1126/science.1998122
+AP-2 dimers,TFAP2C,TFAP2C,doi:10.1126/science.1998122
+AP-2 dimers,TFAP2D,TFAP2D,doi:10.1126/science.1998122
+AP-2 dimers,TFAP2B,,doi:10.1126/science.1998122
+APC/C,APC1/TSG24,ANAPC1,doi:10.1038/nrm1988
+APC/C,DOC1/APC10,ANAPC10,doi:10.1038/nrm1988
+APC/C,APC11,ANAPC11,doi:10.1038/nrm1988
+APC/C,SWM1/APC13,ANAPC13,doi:10.1038/nrm1988
+APC/C,APC15,ANAPC15,doi:10.1038/ncb2347
+APC/C,C10orf104,ANAPC16,doi:10.1126/science.1181348
+APC/C,APC2,ANAPC2,doi:10.1038/nrm1988
+APC/C,APC4,ANAPC4,doi:10.1038/nrm1988
+APC/C,APC5,ANAPC5,doi:10.1038/nrm1988
+APC/C,APC7,ANAPC7,doi:10.1038/nrm1988
+APC/C,CDC16/APC6,CDC16,doi:10.1038/nrm1988
+APC/C,CDC23/APC8,CDC23,doi:10.1038/nrm1988
+APC/C,CDC26,CDC26,doi:10.1038/nrm1988
+APC/C,CDC27/APC3,CDC27,doi:10.1038/nrm1988
+ASAP,Acinus,ACIN1 (1),doi:10.1038/nsmb.2242
+ASAP,Acinus,ACIN1 (2),doi:10.1038/nsmb.2242
+ASAP,Acinus,ACIN1 (3),doi:10.1038/nsmb.2242
+ASAP,Acinus,ACIN1 (4),doi:10.1038/nsmb.2242
+ASAP,RNPS1,RNPS1,doi:10.1038/nsmb.2242
+ASAP,SAP18,SAP18,doi:10.1038/nsmb.2242
+ATAC,NC2B,DR1,doi:10.1016/j.tibs.2017.09.001
+ATAC,GCN5,KAT2A,doi:10.1016/j.tibs.2017.09.001
+ATAC,MBIP,MBIP,doi:10.1016/j.tibs.2017.09.001
+ATAC,SGF29,SGF29,doi:10.1016/j.tibs.2017.09.001
+ATAC,ADA2A,TADA2A,doi:10.1016/j.tibs.2017.09.001
+ATAC,ADA3,TADA3,doi:10.1016/j.tibs.2017.09.001
+ATAC,WDR5,WDR5,doi:10.1016/j.tibs.2017.09.001
+ATAC,YEATS2,YEATS2,doi:10.1016/j.tibs.2017.09.001
+ATAC,ZZZ3,ZZZ3,doi:10.1016/j.tibs.2017.09.001
+ATAC,CRBP2,,doi:10.1016/j.tibs.2017.09.001
+B-MYB-MuvB,LIN37,LIN37,doi:10.1038/cdd.2017.172
+B-MYB-MuvB,LIN52,LIN52,doi:10.1038/cdd.2017.172
+B-MYB-MuvB,LIN54,LIN54,doi:10.1038/cdd.2017.172
+B-MYB-MuvB,LIN9,LIN9,doi:10.1038/cdd.2017.172
+B-MYB-MuvB,B-MYB,MYBL2,doi:10.1038/cdd.2017.172
+B-MYB-MuvB,RBBP4,RBBP4,doi:10.1038/cdd.2017.172
+Base Excision Repair Complex,POLB,POLB,doi:10.1093/nar/gkl1159
+Base Excision Repair Complex,POLE,POLE3,doi:10.1093/nar/gkl1159
+Base Excision Repair Complex,XRCC1,XRCC1 (1),doi:10.1093/nar/gkl1159
+Base Excision Repair Complex,XRCC1,XRCC1 (2),doi:10.1093/nar/gkl1159
+Base Excision Repair Complex,APE1,,doi:10.1093/nar/gkl1159
+Base Excision Repair Complex,Cyclin A,,doi:10.1093/nar/gkl1159
+Base Excision Repair Complex,DNA ligase 1,,doi:10.1093/nar/gkl1159
+Base Excision Repair Complex,POLA,,doi:10.1093/nar/gkl1159
+Base Excision Repair Complex,POLD,,doi:10.1093/nar/gkl1159
+Base Excision Repair Complex,UNG2,,doi:10.1093/nar/gkl1159
+C complex spliceosome,ALYREF,ALYREF (1),corum:1181
+C complex spliceosome,ALYREF,ALYREF (2),corum:1181
+C complex spliceosome,AQR,AQR,corum:1181
+C complex spliceosome,CACTIN,CACTIN,corum:1181
+C complex spliceosome,CDC40,CDC40,corum:1181
+C complex spliceosome,CDC5L,CDC5L,corum:1181
+C complex spliceosome,CRNKL1,CRNKL1,corum:1181
+C complex spliceosome,CWC15,CWC15,corum:1181
+C complex spliceosome,CWC22,CWC22,corum:1181
+C complex spliceosome,CWC27,CWC27,corum:1181
+C complex spliceosome,DDX23,DDX23,corum:1181
+C complex spliceosome,DDX41,DDX41,corum:1181
+C complex spliceosome,DDX5,DDX5,corum:1181
+C complex spliceosome,DHX35,DHX35,corum:1181
+C complex spliceosome,DHX38,DHX38,corum:1181
+C complex spliceosome,DHX8,DHX8,corum:1181
+C complex spliceosome,EFTUD2,EFTUD2,corum:1181
+C complex spliceosome,EIF4A3,EIF4A3,corum:1181
+C complex spliceosome,FRG1,FRG1,corum:1181
+C complex spliceosome,GPATCH1,GPATCH1,corum:1181
+C complex spliceosome,HNRNPA1,HNRNPA1,corum:1181
+C complex spliceosome,HNRNPA2B1,HNRNPA2B1,corum:1181
+C complex spliceosome,HNRNPA3,HNRNPA3,corum:1181
+C complex spliceosome,HNRNPC,HNRNPC (1),corum:1181
+C complex spliceosome,HNRNPC,HNRNPC (2),corum:1181
+C complex spliceosome,HNRNPF,HNRNPF,corum:1181
+C complex spliceosome,HNRNPH1,HNRNPH1,corum:1181
+C complex spliceosome,HNRNPK,HNRNPK,corum:1181
+C complex spliceosome,HNRNPM,HNRNPM (1),corum:1181
+C complex spliceosome,HNRNPM,HNRNPM (2),corum:1181
+C complex spliceosome,HNRNPR,HNRNPR,corum:1181
+C complex spliceosome,HNRNPU,HNRNPU,corum:1181
+C complex spliceosome,ISY1,ISY1/ISY1-RAB43,corum:1181
+C complex spliceosome,LSM2,LSM2,corum:1181
+C complex spliceosome,LSM3,LSM3,corum:1181
+C complex spliceosome,SKIV2L2,MTREX,corum:1181
+C complex spliceosome,PABPC1,PABPC1,corum:1181
+C complex spliceosome,PLRG1,PLRG1,corum:1181
+C complex spliceosome,PNN,PNN,corum:1181
+C complex spliceosome,PPIE,PPIE,corum:1181
+C complex spliceosome,PPIL1,PPIL1,corum:1181
+C complex spliceosome,PPIL3,PPIL3,corum:1181
+C complex spliceosome,PPWD1,PPWD1,corum:1181
+C complex spliceosome,PRPF19,PRPF19,corum:1181
+C complex spliceosome,PRPF4B,PRPF4B,corum:1181
+C complex spliceosome,PRPF6,PRPF6,corum:1181
+C complex spliceosome,PRPF8,PRPF8,corum:1181
+C complex spliceosome,RALY,RALY,corum:1181
+C complex spliceosome,RBM22,RBM22,corum:1181
+C complex spliceosome,RBM8A,RBM8A,corum:1181
+C complex spliceosome,RBMX,RBMX,corum:1181
+C complex spliceosome,SART1,SART1,corum:1181
+C complex spliceosome,SF3A1,SF3A1,corum:1181
+C complex spliceosome,SF3A2,SF3A2,corum:1181
+C complex spliceosome,SF3A3,SF3A3,corum:1181
+C complex spliceosome,SF3B1,SF3B1,corum:1181
+C complex spliceosome,SF3B2,SF3B2,corum:1181
+C complex spliceosome,SF3B3,SF3B3,corum:1181
+C complex spliceosome,SLU7,SLU7,corum:1181
+C complex spliceosome,SNRNP200,SNRNP200,corum:1181
+C complex spliceosome,SNRNP40,SNRNP40,corum:1181
+C complex spliceosome,SNRPA1,SNRPA1,corum:1181
+C complex spliceosome,SNRPB,SNRPB/SNRPN/SNURF,corum:1181
+C complex spliceosome,SNRPB2,SNRPB2,corum:1181
+C complex spliceosome,SNRPD1,SNRPD1,corum:1181
+C complex spliceosome,SNRPD2,SNRPD2,corum:1181
+C complex spliceosome,SNRPD3,SNRPD3,corum:1181
+C complex spliceosome,SNRPE,SNRPE,corum:1181
+C complex spliceosome,SNRPF,SNRPF,corum:1181
+C complex spliceosome,SNRPG,SNRPG,corum:1181
+C complex spliceosome,SNW1,SNW1,corum:1181
+C complex spliceosome,SRRM1,SRRM1,corum:1181
+C complex spliceosome,SRRM2,SRRM2,corum:1181
+C complex spliceosome,SRSF1,SRSF1,corum:1181
+C complex spliceosome,SYF2,SYF2,corum:1181
+C complex spliceosome,SYNCRIP,SYNCRIP,corum:1181
+C complex spliceosome,TFIP11,TFIP11,corum:1181
+C complex spliceosome,U2AF1,U2AF1/U2AF1L5,corum:1181
+C complex spliceosome,WDR83,WDR83,corum:1181
+C complex spliceosome,XAB2,XAB2,corum:1181
+C complex spliceosome,ZCCHC8,ZCCHC8,corum:1181
+C complex spliceosome,DGCR14,,corum:1181
+C complex spliceosome,MAGOH,,corum:1181
+CDCA5-PDS5-Cohesin,CDCA5,CDCA5,doi:10.1016/j.molcel.2005.03.017
+CDCA5-PDS5-Cohesin,PDS5A,PDS5A,doi:10.1016/j.molcel.2005.03.017
+CDCA5-PDS5-Cohesin,RAD21,RAD21,doi:10.1016/j.molcel.2005.03.017
+CDCA5-PDS5-Cohesin,SMC3,SMC3,doi:10.1016/j.molcel.2005.03.017
+CDCA5-PDS5-Cohesin,PDS5B,,doi:10.1016/j.molcel.2005.03.017
+Centralspindlin,MKLP1,KIF23,doi:10.1002/cm.21065
+Centralspindlin,CYK-4,RACGAP1,doi:10.1002/cm.21065
+CHTOP-methylosome,CHTOP,CHTOP,doi:10.1016/j.celrep.2014.08.071
+CHTOP-methylosome,ERH,ERH,doi:10.1016/j.celrep.2014.08.071
+CHTOP-methylosome,MEP50,,doi:10.1016/j.celrep.2014.08.071
+CHTOP-methylosome,PRMT1,,doi:10.1016/j.celrep.2014.08.071
+CHTOP-methylosome,PRMT5,,doi:10.1016/j.celrep.2014.08.071
+Cohesin,RAD21,RAD21,doi:10.1371/journal.pgen.1007118
+Cohesin,SMC1,SMC1A,doi:10.1371/journal.pgen.1007118
+Cohesin,SMC3,SMC3,doi:10.1371/journal.pgen.1007118
+Cohesin,STAG2,STAG2,doi:10.1371/journal.pgen.1007118
+Cohesin,STAG1,,doi:10.1371/journal.pgen.1007118
+Cohesin,STAG3,,doi:10.1371/journal.pgen.1007118
+Cohesin loading complex,MAU2,MAU2,doi:10.1242/jcs.197236
+Cohesin loading complex,NIPBL,NIPBL,doi:10.1242/jcs.197236
+CSE1L-RAN-KPNA2,KPNA2,KPNA2,doi:10.1016/S0092-8674(00)80372-4
+CSE1L-RAN-KPNA2,RAN,RAN,doi:10.1016/S0092-8674(00)80372-4
+CSE1L-RAN-KPNA2,CSE1L,,doi:10.1016/S0092-8674(00)80372-4
+CtBP,CtBP2,CTBP2,doi:10.1038/nature01550
+CtBP,EuHMT,EHMT1,doi:10.1038/nature01550
+CtBP,G9a,EHMT2,doi:10.1038/nature01550
+CtBP,HDAC1,HDAC1,doi:10.1038/nature01550
+CtBP,HDAC2,HDAC2,doi:10.1038/nature01550
+CtBP,NPAO,KDM1A,doi:10.1038/nature01550
+CtBP,CoREST,RCOR1 (1),doi:10.1038/nature01550
+CtBP,CoREST,RCOR1 (2),doi:10.1038/nature01550
+CtBP,RREB-1,RREB1,doi:10.1038/nature01550
+CtBP,CtBP1,,doi:10.1038/nature01550
+CtBP,HPC2,,doi:10.1038/nature01550
+CtBP,KIAA0222,,doi:10.1038/nature01550
+CtBP,ZNF217,,doi:10.1038/nature01550
+DSIF complex,SUPT4H1,SUPT4H1,corum:2860
+DSIF complex,SUPT5H,SUPT5H,corum:2860
+EMSY,EMSY,EMSY,doi:10.1016/j.cell.2010.08.020;doi:10.1074/jbc.M115.701227
+EMSY,GATAD1,GATAD1,doi:10.1016/j.cell.2010.08.020;doi:10.1074/jbc.M115.701227
+EMSY,HDAC1,HDAC1,doi:10.1074/jbc.M115.701227
+EMSY,HDAC2,HDAC2,doi:10.1074/jbc.M115.701227
+EMSY,Jarid1a,KDM5A,doi:10.1016/j.cell.2010.08.020;doi:10.1074/jbc.M115.701227
+EMSY,MORF4L1,MORF4L1,doi:10.1074/jbc.M115.701227
+EMSY,MORF4L2,MORF4L2,doi:10.1074/jbc.M115.701227
+EMSY,PHF12,PHF12,doi:10.1074/jbc.M115.701227
+EMSY,RBBP4,RBBP4,doi:10.1074/jbc.M115.701227
+EMSY,RBBP7,RBBP7,doi:10.1074/jbc.M115.701227
+EMSY,SIN3B,SIN3B,doi:10.1074/jbc.M115.701227
+Fanconi Anemia,CENPS,CENPS/CENPS-CORT,doi:10.1016/j.cell.2014.12.031;doi:10.1016/j.molcel.2010.01.039
+Fanconi Anemia,CENPX,CENPX,doi:10.1016/j.cell.2014.12.031;doi:10.1016/j.molcel.2010.01.039
+Fanconi Anemia,FAAP24,FAAP24,doi:10.1016/j.molcel.2010.01.036;doi:10.1016/j.cell.2014.12.031
+Fanconi Anemia,FANCA,FANCA,doi:10.1016/j.molcel.2010.01.036;doi:10.1016/j.cell.2014.12.031
+Fanconi Anemia,FANCM,FANCM,doi:10.1016/j.molcel.2010.01.036;doi:10.1016/j.cell.2014.12.031;doi:10.1016/j.molcel.2010.01.039 
+Fanconi Anemia,FAAP100,,doi:10.1016/j.molcel.2010.01.036;doi:10.1016/j.cell.2014.12.031
+Fanconi Anemia,FAAP20,,doi:10.1016/j.cell.2014.12.031
+Fanconi Anemia,FANCB,,doi:10.1016/j.molcel.2010.01.036;doi:10.1016/j.cell.2014.12.031
+Fanconi Anemia,FANCC,,doi:10.1016/j.molcel.2010.01.036;doi:10.1016/j.cell.2014.12.031
+Fanconi Anemia,FANCE,,doi:10.1016/j.molcel.2010.01.036;doi:10.1016/j.cell.2014.12.031
+Fanconi Anemia,FANCF,,doi:10.1016/j.molcel.2010.01.036;doi:10.1016/j.cell.2014.12.031
+Fanconi Anemia,FANCG,,doi:10.1016/j.molcel.2010.01.036;doi:10.1016/j.cell.2014.12.031
+Fanconi Anemia,FANCL,,doi:10.1016/j.molcel.2010.01.036;doi:10.1016/j.cell.2014.12.031
+Fanconi Anemia,HES1,,doi:10.1016/j.molcel.2010.01.036
+G9a/GLP,EHMT1,EHMT1,doi:10.1080/23262133.2017.1316888
+G9a/GLP,EHMT2,EHMT2,doi:10.1080/23262133.2017.1316888
+HADHA/B,HADHA,HADHA,doi:10.1172/JCI117158
+HADHA/B,HADHB,HADHB,doi:10.1172/JCI117158
+HBO1,BRPF2,BRD1,doi:10.1002/jcp.26010
+HBO1,BRPF3,BRPF3,doi:10.1002/jcp.26010;doi:10.15252/embj.201591293 
+HDAC-ELMSAN1-DNTTIP1,DNTTIP1,DNTTIP1,doi:10.1093/nar/gkv068
+HDAC-ELMSAN1-DNTTIP1,MIDEAS,ELMSAN1,doi:10.1093/nar/gkv068
+HDAC-ELMSAN1-DNTTIP1,HDAC1,HDAC1,doi:10.1093/nar/gkv068
+HDAC-ELMSAN1-DNTTIP1,HDAC2,HDAC2,doi:10.1093/nar/gkv068
+HIF1 heterodimer,ARNT,ARNT,doi:10.1242/jcs.068122
+HIF1 heterodimer,HIF1A,HIF1A,doi:10.1242/jcs.068122
+HUCA,CABIN1,CABIN1,doi:10.1128/MCB.05546-11
+HUCA,HIRA,HIRA,doi:10.1128/MCB.05546-11
+HUCA,UBN1,UBN1,doi:10.1128/MCB.05546-11
+HUCA,ASF1A,,doi:10.1128/MCB.05546-11
+HUCA,H3.3,,doi:10.1128/MCB.05546-11
+HUCA,H4,,doi:10.1128/MCB.05546-11
+HUSH,MPP8,MPHOSPH8,doi:10.1126/science.aaa7227
+HUSH,Periphilin,PPHLN1 (1),doi:10.1126/science.aaa7227
+HUSH,Periphilin,PPHLN1 (2),doi:10.1126/science.aaa7227
+HUSH,Periphilin,PPHLN1 (3),doi:10.1126/science.aaa7227
+HUSH,TASOR,TASOR,doi:10.1126/science.aaa7227
+IGF2BP1-mRNP,DHX9,DHX9,doi:10.1261/rna.1175909
+IGF2BP1-mRNP,HNRNPU,HNRNPU,doi:10.1261/rna.1175909
+IGF2BP1-mRNP,IGF2BP1,IGF2BP1,doi:10.1261/rna.1175909
+IGF2BP1-mRNP,SYNCRIP,SYNCRIP,doi:10.1261/rna.1175909
+IGF2BP1-mRNP,YBX1,YBX1,doi:10.1261/rna.1175909
+Integrator,INTS1,INTS1,doi:10.1016/j.bbagrm.2016.07.008
+Integrator,INTS10,INTS10,doi:10.1016/j.bbagrm.2016.07.008
+Integrator,INTS11,INTS11,doi:10.1016/j.bbagrm.2016.07.008
+Integrator,INTS12,INTS12,doi:10.1016/j.bbagrm.2016.07.008
+Integrator,INTS13,INTS13,doi:10.1016/j.bbagrm.2016.07.008
+Integrator,INTS14,INTS14,doi:10.1016/j.bbagrm.2016.07.008
+Integrator,INTS2,INTS2,doi:10.1016/j.bbagrm.2016.07.008
+Integrator,INTS3,INTS3,doi:10.1016/j.bbagrm.2016.07.008
+Integrator,INTS4,INTS4,doi:10.1016/j.bbagrm.2016.07.008
+Integrator,INTS5,INTS5,doi:10.1016/j.bbagrm.2016.07.008
+Integrator,INTS6,INTS6,doi:10.1016/j.bbagrm.2016.07.008
+Integrator,INTS7,INTS7,doi:10.1016/j.bbagrm.2016.07.008
+Integrator,INTS8,INTS8,doi:10.1016/j.bbagrm.2016.07.008
+Integrator,INTS9,INTS9,doi:10.1016/j.bbagrm.2016.07.008
+KAP1-ATRX,ATRX,ATRX,doi:10.1080/15592294.2016.1169351
+KAP1-ATRX,TRIM28,TRIM28,doi:10.1080/15592294.2016.1169351
+KAP1-ATRX,SETDB1,,doi:10.1080/15592294.2016.1169351
+KAP1-ATRX,ZNF274,,doi:10.1080/15592294.2016.1169351
+KAP1-HP1,CBX3,CBX3,doi:10.1074/jbc.R111.252569
+KAP1-HP1,CBX5,CBX5,doi:10.1074/jbc.R111.252569
+KAP1-HP1,KAP1,TRIM28,doi:10.1074/jbc.R111.252569
+KAP1-HP1,CBX1,,doi:10.1074/jbc.R111.252569
+KAP1-HP1,KRAB-ZNF,,doi:10.1074/jbc.R111.252569
+KAP1-SETDB1-DNMT1-ZNF304,DNMT1,DNMT1 (1),doi:10.7554/eLife.02313
+KAP1-SETDB1-DNMT1-ZNF304,DNMT1,DNMT1 (2),doi:10.7554/eLife.02313
+KAP1-SETDB1-DNMT1-ZNF304,KAP1,TRIM28,doi:10.7554/eLife.02313
+KAP1-SETDB1-DNMT1-ZNF304,SETDB1,,doi:10.7554/eLife.02313
+KAP1-SETDB1-DNMT1-ZNF304,ZNF304,,doi:10.7554/eLife.02313
+MICOS,CHCHD3,CHCHD3,corum:6255
+MICOS,IMMT,IMMT,corum:6255
+MICOS,APOO,,corum:6255
+MICOS,APOOL,,corum:6255
+MICOS,CHCHD6,,corum:6255
+MICOS,MIC13,,corum:6255
+MICOS,MINOS1,,corum:6255
+MLL1/2,MLL2,-KMT2D,doi:10.1146/annurev-biochem-051710-134100
+MLL1/2,ASH2,ASH2L,doi:10.1146/annurev-biochem-051710-134100
+MLL1/2,DPY30,DPY30,doi:10.1146/annurev-biochem-051710-134100
+MLL1/2,HCF1,HCFC1 (1),doi:10.1146/annurev-biochem-051710-134100
+MLL1/2,HCF1,HCFC1 (2),doi:10.1146/annurev-biochem-051710-134100
+MLL1/2,MLL1,KMT2A,doi:10.1146/annurev-biochem-051710-134100
+MLL1/2,MLL2,KMT2B,doi:10.1146/annurev-biochem-051710-134100
+MLL1/2,MENIN,MEN1,doi:10.1146/annurev-biochem-051710-134100
+MLL1/2,RBBP5,RBBP5,doi:10.1146/annurev-biochem-051710-134100
+MLL1/2,WDR5,WDR5,doi:10.1146/annurev-biochem-051710-134100
+MLL3/4,MLL3/4,-KMT2B,doi:10.1146/annurev-biochem-051710-134100
+MLL3/4,ASH2,ASH2L,doi:10.1146/annurev-biochem-051710-134100
+MLL3/4,DPY30,DPY30,doi:10.1146/annurev-biochem-051710-134100
+MLL3/4,UTX,KDM6A,doi:10.1146/annurev-biochem-051710-134100
+MLL3/4,MLL3,KMT2C,doi:10.1146/annurev-biochem-051710-134100
+MLL3/4,MLL4,KMT2D,doi:10.1146/annurev-biochem-051710-134100
+MLL3/4,NCOA6,NCOA6,doi:10.1146/annurev-biochem-051710-134100
+MLL3/4,PA1,PAGR1,doi:10.1146/annurev-biochem-051710-134100
+MLL3/4,PTIP,PAXIP1,doi:10.1146/annurev-biochem-051710-134100
+MLL3/4,RBBP5,RBBP5,doi:10.1146/annurev-biochem-051710-134100
+MLL3/4,WDR5,WDR5,doi:10.1146/annurev-biochem-051710-134100
+MLL5-OGT-USP7,MLL5,KMT2E,doi:10.1371/journal.pone.0145023
+MLL5-OGT-USP7,OGT,OGT,doi:10.1371/journal.pone.0145023
+MLL5-OGT-USP7,USP7,USP7,doi:10.1371/journal.pone.0145023
+MRN,MRE11,MRE11,doi:10.1074/jbc.273.34.21447
+MRN,NBN,NBN,doi:10.1074/jbc.273.34.21447
+MRN,RAD50,RAD50,doi:10.1074/jbc.273.34.21447
+N-CoR1,GPS2,GPS2,doi:10.1016/S1097-2765(02)00468-9
+N-CoR1,HDAC3,HDAC3,corum:1413
+N-CoR1,NCOR1,NCOR1,corum:1413
+N-CoR1,SF3A1,SF3A1,corum:1413
+N-CoR1,SF3B3,SF3B3,corum:1413
+N-CoR1,SMARCA4,SMARCA4 (1),corum:1413
+N-CoR1,SMARCA4,SMARCA4 (2),corum:1413
+N-CoR1,SMARCB1,SMARCB1,corum:1413
+N-CoR1,SMARCC1,SMARCC1,corum:1413
+N-CoR1,SMARCC2,SMARCC2 (1),corum:1413
+N-CoR1,SMARCC2,SMARCC2 (2),corum:1413
+N-CoR1,SRCAP,SRCAP,corum:1413
+N-CoR1,TBL1,TBL1XR1,doi:10.1016/S1097-2765(02)00468-9
+N-CoR1,TRIM28,TRIM28,corum:1413
+N-CoR2,HDAC1,HDAC1,corum:1505
+N-CoR2,HDAC2,HDAC2,corum:1505
+N-CoR2,HDAC3,HDAC3,corum:1505
+N-CoR2,NCOR1,NCOR1,corum:1505
+N-CoR2,NCOR2,NCOR2,corum:1505
+N-CoR2,SAP30,SAP30,corum:1505
+N-CoR2,SIN3A,SIN3A,corum:1505
+ncPRC1,PCGF4,COMMD3-BMI1/BMI1,doi:10.1016/j.cell.2017.08.002
+ncPRC1,PCGF2,PCGF2,doi:10.1016/j.cell.2017.08.002
+ncPRC1,RING1A,RING1,doi:10.1016/j.cell.2017.08.002
+ncPRC1,RING1B,RNF2,doi:10.1016/j.cell.2017.08.002
+ncPRC1,RYBP,RYBP,doi:10.1016/j.cell.2017.08.002
+ncPRC1,YAF2,YAF2,doi:10.1016/j.cell.2017.08.002
+ncPRC1.1,BCOR,BCOR,doi:10.1016/j.cell.2017.08.002
+ncPRC1.1,BCORL1,BCORL1 (1),doi:10.1016/j.cell.2017.08.002
+ncPRC1.1,BCORL1,BCORL1 (2),doi:10.1016/j.cell.2017.08.002
+ncPRC1.1,KDM2B,KDM2B,doi:10.1016/j.cell.2017.08.002
+ncPRC1.1,PCGF1,PCGF1,doi:10.1016/j.cell.2017.08.002
+ncPRC1.1,RING1A,RING1,doi:10.1016/j.cell.2017.08.002
+ncPRC1.1,RING1B,RNF2,doi:10.1016/j.cell.2017.08.002
+ncPRC1.1,RYBP,RYBP,doi:10.1016/j.cell.2017.08.002
+ncPRC1.1,SKP1,SKP1,doi:10.1016/j.cell.2017.08.002
+ncPRC1.1,USP7,USP7,doi:10.1016/j.cell.2017.08.002
+ncPRC1.1,YAF2,YAF2,doi:10.1016/j.cell.2017.08.002
+ncPRC1.3/5,RING1A,RING1,doi:10.1016/j.cell.2017.08.002
+ncPRC1.3/5,RING1B,RNF2,doi:10.1016/j.cell.2017.08.002
+ncPRC1.3/5,RYBP,RYBP,doi:10.1016/j.cell.2017.08.002
+ncPRC1.3/5,WDR5,WDR5,doi:10.1016/j.cell.2017.08.002
+ncPRC1.3/5,YAF2,YAF2,doi:10.1016/j.cell.2017.08.002
+ncPRC1.3/5,AUTS2,,doi:10.1016/j.cell.2017.08.002
+ncPRC1.3/5,CK2,,doi:10.1016/j.cell.2017.08.002
+ncPRC1.3/5,DCAF7,,doi:10.1016/j.cell.2017.08.002
+ncPRC1.3/5,FBRS,,doi:10.1016/j.cell.2017.08.002
+ncPRC1.3/5,PCGF3,,doi:10.1016/j.cell.2017.08.002
+ncPRC1.3/5,PCGF5,,doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,CBX3,-CBX3,doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,E2F6,E2F6,doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,HDAC1,HDAC1,doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,HDAC2,HDAC2,doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,L3MBTL2,L3MBTL2,doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,MAX,MAX (1),doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,MAX,MAX (2),doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,MGA,MGA (1),doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,MGA,MGA (2),doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,PCGF6,PCGF6,doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,RING1A,RING1,doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,RING1B,RNF2,doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,RYBP,RYBP,doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,DP-1,TFDP1,doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,YAF2,YAF2,doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,DCAF7,,doi:10.1016/j.cell.2017.08.002
+ncPRC1.6,WDR5,,doi:10.1016/j.cell.2017.08.002
+NELF,NELFA,NELFA,corum:281
+NELF,NELFE,NELFE,corum:281
+NELF,NELFB,,corum:281
+NELF,NELFCD,,corum:281
+NuA4,Actin,ACTB,doi:10.1016/j.tibs.2017.09.001
+NuA4,BAF53a,ACTL6A,doi:10.1016/j.tibs.2017.09.001
+NuA4,BRD8,BRD8 (1),doi:10.1016/j.tibs.2017.09.001
+NuA4,BRD8,BRD8 (2),doi:10.1016/j.tibs.2017.09.001
+NuA4,DMAP1,DMAP1,doi:10.1016/j.tibs.2017.09.001
+NuA4,EP400,EP400 (1),doi:10.1016/j.tibs.2017.09.001
+NuA4,EP400,EP400 (2),doi:10.1016/j.tibs.2017.09.001
+NuA4,EPC1,EPC1,doi:10.1016/j.tibs.2017.09.001
+NuA4,ING3,ING3,doi:10.1016/j.tibs.2017.09.001
+NuA4,TIP60,KAT5,doi:10.1016/j.tibs.2017.09.001
+NuA4,MBTD1,MBTD1,doi:10.1016/j.tibs.2017.09.001
+NuA4,MEAF6,MEAF6,doi:10.1016/j.tibs.2017.09.001
+NuA4,MRG15,MORF4L1,doi:10.1016/j.tibs.2017.09.001
+NuA4,MRGBP,MRGBP,doi:10.1016/j.tibs.2017.09.001
+NuA4,RUVBL1,RUVBL1,doi:10.1016/j.tibs.2017.09.001
+NuA4,RUVBL2,RUVBL2,doi:10.1016/j.tibs.2017.09.001
+NuA4,TRRAP,TRRAP,doi:10.1016/j.tibs.2017.09.001
+NuA4,VPS72,VPS72,doi:10.1016/j.tibs.2017.09.001
+NuA4,YEATS4,YEATS4,doi:10.1016/j.tibs.2017.09.001
+OST,OST48,DDOST,doi:10.1242/jcs.115410
+OST,Rib I,RPN1,doi:10.1242/jcs.115410
+OST,Rib II,RPN2,doi:10.1242/jcs.115410
+OST,STT3A,STT3A,doi:10.1242/jcs.115410
+OST,STT3B,STT3B,doi:10.1242/jcs.115410
+OST,DAD1,,doi:10.1242/jcs.115410
+OST,DC2,,doi:10.1242/jcs.115410
+OST,KCP2,,doi:10.1242/jcs.115410
+OST,OST4,,doi:10.1242/jcs.115410
+Paf1C,Cdc73,CDC73,doi:10.1016/j.bbagrm.2010.01.001
+Paf1C,Ctr9,CTR9,doi:10.1016/j.bbagrm.2010.01.001
+Paf1C,Leo1,LEO1,doi:10.1016/j.bbagrm.2010.01.001
+Paf1C,Paf1,PAF1,doi:10.1016/j.bbagrm.2010.01.001
+Paf1C,hSki8,WDR61,doi:10.1016/j.bbagrm.2010.01.001
+Paf1C,Rtf1,,doi:10.1016/j.bbagrm.2010.01.001
+PR-DUB,ASXL2,ASXL2,doi:10.1002/pmic.201400013;doi:10.1074/jbc.M115.661553 
+PR-DUB,BAP1,BAP1,doi:10.1002/pmic.201400013;doi:10.1074/jbc.M115.661553 
+PR-DUB,FOXK1,FOXK1,doi:10.1002/pmic.201400013
+PR-DUB,FOXK2,FOXK2,doi:10.1002/pmic.201400013
+PR-DUB,KDM1B,KDM1B,doi:10.1002/pmic.201400013
+PR-DUB,ASXL1*,,doi:10.1002/pmic.201400013
+PR-DUB,MBD5*,,doi:10.1002/pmic.201400013
+PR-DUB,MBD6*,,doi:10.1002/pmic.201400013
+PRC1,CBX2,CBX2,doi:10.1016/j.cell.2017.08.002
+PRC1,CBX4,CBX4,doi:10.1016/j.cell.2017.08.002
+PRC1,CBX8,CBX8,doi:10.1016/j.cell.2017.08.002
+PRC1,PCGF4,COMMD3-BMI1/BMI1,doi:10.1016/j.cell.2017.08.002
+PRC1,PCGF2,PCGF2,doi:10.1016/j.cell.2017.08.002
+PRC1,PHC1,PHC1,doi:10.1016/j.cell.2017.08.002
+PRC1,PHC2,PHC2,doi:10.1016/j.cell.2017.08.002
+PRC1,PHC3,PHC3,doi:10.1016/j.cell.2017.08.002
+PRC1,RING1A,RING1,doi:10.1016/j.cell.2017.08.002
+PRC1,RING1B,RNF2,doi:10.1016/j.cell.2017.08.002
+PRC1,SCMH2,SCML2,doi:10.1016/j.cell.2017.08.002
+PRC1,CBX6,,doi:10.1016/j.cell.2017.08.002
+PRC1,CBX7,,doi:10.1016/j.cell.2017.08.002
+PRC1,SCMH1,,doi:10.1016/j.cell.2017.08.002
+PRC2.1,LCOR,C10orf12,doi:10.1016/j.cell.2017.08.002
+PRC2.1,EED,EED,doi:10.1016/j.cell.2017.08.002
+PRC2.1,EPOP,EPOP,doi:10.1016/j.cell.2017.08.002
+PRC2.1,EZH1,EZH1,doi:10.1016/j.cell.2017.08.002
+PRC2.1,EZH2,EZH2,doi:10.1016/j.cell.2017.08.002
+PRC2.1,LCOR,LCOR,doi:10.1016/j.cell.2017.08.002
+PRC2.1,PCL2,MTF2 (1),doi:10.1016/j.cell.2017.08.002
+PRC2.1,PCL2,MTF2 (2),doi:10.1016/j.cell.2017.08.002
+PRC2.1,PCL1,PHF1,doi:10.1016/j.cell.2017.08.002
+PRC2.1,PCL3,PHF19,doi:10.1016/j.cell.2017.08.002
+PRC2.1,RBBP4,RBBP4,doi:10.1016/j.cell.2017.08.002
+PRC2.1,RBBP7,RBBP7,doi:10.1016/j.cell.2017.08.002
+PRC2.1,SUZ12,SUZ12,doi:10.1016/j.cell.2017.08.002
+PRC2.2,AEBP2,AEBP2,doi:10.1016/j.cell.2017.08.002
+PRC2.2,EED,EED,doi:10.1016/j.cell.2017.08.002
+PRC2.2,EZH1,EZH1,doi:10.1016/j.cell.2017.08.002
+PRC2.2,EZH2,EZH2,doi:10.1016/j.cell.2017.08.002
+PRC2.2,JARID2,JARID2,doi:10.1016/j.cell.2017.08.002
+PRC2.2,RBBP4,RBBP4,doi:10.1016/j.cell.2017.08.002
+PRC2.2,RBBP7,RBBP7,doi:10.1016/j.cell.2017.08.002
+PRC2.2,SUZ12,SUZ12,doi:10.1016/j.cell.2017.08.002
+PSAP,Acinus,PNN,doi:10.1038/nsmb.2242
+PSAP,RNPS1,RNPS1,doi:10.1038/nsmb.2242
+PSAP,SAP18,SAP18,doi:10.1038/nsmb.2242
+PTW/PP1,PP1-alpha,PPP1CA,doi:10.1074/jbc.M110.109801
+PTW/PP1,PP1-beta,PPP1CB,doi:10.1074/jbc.M110.109801
+PTW/PP1,PP1-gamma,PPP1CC,doi:10.1074/jbc.M110.109801
+PTW/PP1,PNUTS,PPP1R10,doi:10.1074/jbc.M110.109801
+PTW/PP1,TOX4,TOX4,doi:10.1074/jbc.M110.109801
+PTW/PP1,WDR82,WDR82,doi:10.1074/jbc.M110.109801
+RMI/BLM,BLM,BLM,doi:10.1101/gad.1732808
+RMI/BLM,RMI1,RMI1,doi:10.1101/gad.1732808
+RMI/BLM,RMI2,RMI2,doi:10.1101/gad.1732808
+RMI/BLM,TOP3A,TOP3A,doi:10.1101/gad.1732808
+RNA Pol I,A34.5,CD3EAP,doi:10.1016/j.tibs.2011.12.001
+RNA Pol I,A190,POLR1A,doi:10.1016/j.tibs.2011.12.001
+RNA Pol I,A135,POLR1B,doi:10.1016/j.tibs.2011.12.001
+RNA Pol I,AC40,POLR1C,doi:10.1016/j.tibs.2011.12.001
+RNA Pol I,A49,POLR1E (1),doi:10.1016/j.tibs.2011.12.001
+RNA Pol I,A49,POLR1E (2),doi:10.1016/j.tibs.2011.12.001
+RNA Pol I,Rpb5,POLR2E,doi:10.1016/j.tibs.2011.12.001
+RNA Pol I,Rpb6,POLR2F,doi:10.1016/j.tibs.2011.12.001
+RNA Pol I,Rpb8,POLR2H,doi:10.1016/j.tibs.2011.12.001
+RNA Pol I,Rpb12,POLR2K,doi:10.1016/j.tibs.2011.12.001
+RNA Pol I,Rpb10,POLR2L,doi:10.1016/j.tibs.2011.12.001
+RNA Pol I,A43,TWISTNB,doi:10.1016/j.tibs.2011.12.001
+RNA Pol I,A12.2,ZNRD1,doi:10.1016/j.tibs.2011.12.001
+RNA Pol I,A14,,doi:10.1016/j.tibs.2011.12.001
+RNA Pol I,AC19,,doi:10.1016/j.tibs.2011.12.001
+RNA Pol II,Rpb1,POLR2A,doi:10.1016/j.tibs.2011.12.001
+RNA Pol II,Rpb2,POLR2B,doi:10.1016/j.tibs.2011.12.001
+RNA Pol II,Rpb3,POLR2C,doi:10.1016/j.tibs.2011.12.001
+RNA Pol II,Rpb4,POLR2D,doi:10.1016/j.tibs.2011.12.001
+RNA Pol II,Rpb5,POLR2E,doi:10.1016/j.tibs.2011.12.001
+RNA Pol II,Rpb7,POLR2E,doi:10.1016/j.tibs.2011.12.001
+RNA Pol II,Rpb6,POLR2F,doi:10.1016/j.tibs.2011.12.001
+RNA Pol II,Rpb8,POLR2H,doi:10.1016/j.tibs.2011.12.001
+RNA Pol II,Rpb9,POLR2I,doi:10.1016/j.tibs.2011.12.001
+RNA Pol II,Rpb11,"POLR2J/POLR2J[2,3]",doi:10.1016/j.tibs.2011.12.001
+RNA Pol II,Rpb12,POLR2K,doi:10.1016/j.tibs.2011.12.001
+RNA Pol II,Rpb10,POLR2L,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,AC40,POLR1C,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,Rpb5,POLR2E,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,Rpb6,POLR2F,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,Rpb8,POLR2H,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,Rpb12,POLR2K,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,Rpb10,POLR2L,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,C53,POLR3D,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,C37,POLR3E,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,AC19,,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,C11,,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,C128,,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,C160,,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,C17,,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,C25,,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,C31,,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,C34,,doi:10.1016/j.tibs.2011.12.001
+RNA Pol III,C82,,doi:10.1016/j.tibs.2011.12.001
+RPA,RPA1,RPA1,doi:10.1074/jbc.M808963200
+RPA,RPA2,RPA2,doi:10.1074/jbc.M808963200
+RPA,RPA3,RPA3,doi:10.1074/jbc.M808963200
+SAGA,ATXN7,ATXN7,doi:10.1016/j.tibs.2017.09.001
+SAGA,ATXN7L3,ATXN7L3,doi:10.1016/j.tibs.2017.09.001
+SAGA,ENY2,ENY2,doi:10.1016/j.tibs.2017.09.001
+SAGA,GCN5,KAT2A,doi:10.1016/j.tibs.2017.09.001
+SAGA,SF3B3,SF3B3,doi:10.1016/j.tibs.2017.09.001
+SAGA,SF3B5,SF3B5,doi:10.1016/j.tibs.2017.09.001
+SAGA,SGF29,SGF29,doi:10.1016/j.tibs.2017.09.001
+SAGA,SUPT20H,SUPT20H,doi:10.1016/j.tibs.2017.09.001
+SAGA,SUPT3H,SUPT3H,doi:10.1016/j.tibs.2017.09.001
+SAGA,SUPT7L,SUPT7L,doi:10.1016/j.tibs.2017.09.001
+SAGA,TADA1,TADA1,doi:10.1016/j.tibs.2017.09.001
+SAGA,ADA2B,TADA2B,doi:10.1016/j.tibs.2017.09.001
+SAGA,ADA3,TADA3,doi:10.1016/j.tibs.2017.09.001
+SAGA,TAF10,TAF10,doi:10.1016/j.tibs.2017.09.001
+SAGA,TAF12,TAF12,doi:10.1016/j.tibs.2017.09.001
+SAGA,TAF5L,TAF5L,doi:10.1016/j.tibs.2017.09.001
+SAGA,TAF6L,TAF6L,doi:10.1016/j.tibs.2017.09.001
+SAGA,TAF9,TAF9,doi:10.1016/j.tibs.2017.09.001
+SAGA,TRRAP,TRRAP,doi:10.1016/j.tibs.2017.09.001
+SAGA,USP22,,doi:10.1016/j.tibs.2017.09.001
+SCF,CUL1,CUL1,doi:10.1073/pnas.1519389113
+SCF,FBXL6,FBXL6,doi:10.1073/pnas.1519389113
+SCF,FBXO11,FBXO11,doi:10.1073/pnas.1519389113
+SCF,FBXO28,FBXO28,doi:10.1073/pnas.1519389113
+SCF,FBXO38,FBXO38,doi:10.1073/pnas.1519389113
+SCF,RBX1,RBX1,doi:10.1073/pnas.1519389113
+SCF,SKP1,SKP1,doi:10.1073/pnas.1519389113
+SET1A/B,ASH2,ASH2L,doi:10.1146/annurev-biochem-051710-134100
+SET1A/B,CXXC1,CXXC1,doi:10.1146/annurev-biochem-051710-134100
+SET1A/B,DPY30,DPY30,doi:10.1146/annurev-biochem-051710-134100
+SET1A/B,HCF1,HCFC1 (1),doi:10.1146/annurev-biochem-051710-134100
+SET1A/B,HCF1,HCFC1 (2),doi:10.1146/annurev-biochem-051710-134100
+SET1A/B,RBBP5,RBBP5,doi:10.1146/annurev-biochem-051710-134100
+SET1A/B,SET1A,SETD1A,doi:10.1146/annurev-biochem-051710-134100
+SET1A/B,SET1B,SETD1B,doi:10.1146/annurev-biochem-051710-134100
+SET1A/B,WDR5,WDR5,doi:10.1146/annurev-biochem-051710-134100
+SET1A/B,WDR82,WDR82,doi:10.1146/annurev-biochem-051710-134100
+SF3B,SF3B14B,PHF5A,doi:10.1016/j.tibs.2017.09.001
+SF3B,SF3B155,SF3B1,doi:10.1016/j.tibs.2017.09.001
+SF3B,SF3B145,SF3B2,doi:10.1016/j.tibs.2017.09.001
+SF3B,SF3B3,SF3B3,doi:10.1016/j.tibs.2017.09.001
+SF3B,SF3B49,SF3B4,doi:10.1016/j.tibs.2017.09.001
+SF3B,SF3B5,SF3B5,doi:10.1016/j.tibs.2017.09.001
+SF3B,SF3B14A,SF3B6,doi:10.1016/j.tibs.2017.09.001
+SIN3A/B,p33-ING1,ING1,doi:10.1128/MCB.22.3.835
+SIN3A/B,ING2,ING2,doi:10.1016/j.molcel.2005.12.007
+SIN3A/B,SINHCAF,SINHCAF,doi:10.1074/mcp.M112.020255
+SLF1/2-RAD18,RAD18,RAD18,doi:10.1126/science.1253671
+SLF1/2-RAD18,SLF1,SLF1,doi:10.1126/science.1253671
+SLF1/2-RAD18,SLF2,SLF2,doi:10.1126/science.1253671
+SNARP,BLCALF1,BCLAF1 (1),doi:10.1158/0008-5472.CAN-08-1217
+SNARP,BLCALF1,BCLAF1 (2),doi:10.1158/0008-5472.CAN-08-1217
+SNARP,Pinin,PNN,doi:10.1158/0008-5472.CAN-08-1217
+SNARP,SkIP,SCD,doi:10.1158/0008-5472.CAN-08-1217
+SNARP,SNIP1,SNIP1,doi:10.1158/0008-5472.CAN-08-1217
+SNARP,THRAP3,THRAP3,doi:10.1158/0008-5472.CAN-08-1217
+Spliceosome,ACIN1,ACIN1 (1),corum:351
+Spliceosome,ACIN1,ACIN1 (2),corum:351
+Spliceosome,ACIN1,ACIN1 (3),corum:351
+Spliceosome,ACIN1,ACIN1 (4),corum:351
+Spliceosome,ALYREF,ALYREF (1),corum:351
+Spliceosome,ALYREF,ALYREF (2),corum:351
+Spliceosome,AQR,AQR,corum:351
+Spliceosome,BCAS2,BCAS2,corum:351
+Spliceosome,BUD13,BUD13,corum:351
+Spliceosome,BUD31,BUD31,corum:351
+Spliceosome,CACTIN,CACTIN,corum:351
+Spliceosome,CD2BP2,CD2BP2,corum:351
+Spliceosome,CDC40,CDC40,corum:351
+Spliceosome,CDC5L,CDC5L,corum:351
+Spliceosome,CDK12,CDK12,corum:351
+Spliceosome,CIRBP,CIRBP,corum:351
+Spliceosome,CRNKL1,CRNKL1,corum:351
+Spliceosome,CTNNBL1,CTNNBL1,corum:351
+Spliceosome,CWC15,CWC15,corum:351
+Spliceosome,CWC22,CWC22,corum:351
+Spliceosome,DDX17,DDX17 (1),corum:351
+Spliceosome,DDX17,DDX17 (2),corum:351
+Spliceosome,DDX23,DDX23,corum:351
+Spliceosome,DDX39B,DDX39B,corum:351
+Spliceosome,DDX3X,DDX3X (1),corum:351
+Spliceosome,DDX3X,DDX3X (2),corum:351
+Spliceosome,DDX41,DDX41,corum:351
+Spliceosome,DDX46,DDX46 (1),corum:351
+Spliceosome,DDX46,DDX46 (2),corum:351
+Spliceosome,DDX5,DDX5,corum:351
+Spliceosome,DHX15,DHX15,corum:351
+Spliceosome,DHX16,DHX16,corum:351
+Spliceosome,DHX38,DHX38,corum:351
+Spliceosome,DHX8,DHX8,corum:351
+Spliceosome,DHX9,DHX9,corum:351
+Spliceosome,DNAJC8,DNAJC8,corum:351
+Spliceosome,EFTUD2,EFTUD2,corum:351
+Spliceosome,EIF4A3,EIF4A3,corum:351
+Spliceosome,DGCR14,ESS2,corum:351
+Spliceosome,HTATSF1,HTATSF1,corum:351
+Spliceosome,IGF2BP3,IGF2BP3,corum:351
+Spliceosome,IK,IK,corum:351
+Spliceosome,ISY1,ISY1/ISY1-RAB43,corum:351
+Spliceosome,LSM2,LSM2,corum:351
+Spliceosome,LSM3,LSM3,corum:351
+Spliceosome,LSM4,LSM4,corum:351
+Spliceosome,LSM6,LSM6,corum:351
+Spliceosome,LSM7,LSM7,corum:351
+Spliceosome,LUC7L3,LUC7L3,corum:351
+Spliceosome,MFAP1,MFAP1,corum:351
+Spliceosome,SKIV2L2,MTREX,corum:351
+Spliceosome,NCBP1,NCBP1,corum:351
+Spliceosome,NCBP2,NCBP2,corum:351
+Spliceosome,NUDT21,NUDT21,corum:351
+Spliceosome,PABPC1,PABPC1,corum:351
+Spliceosome,PAXBP1,PAXBP1,corum:351
+Spliceosome,PLRG1,PLRG1,corum:351
+Spliceosome,PPIE,PPIE,corum:351
+Spliceosome,PPIH,PPIH,corum:351
+Spliceosome,PPIL1,PPIL1,corum:351
+Spliceosome,PPIL3,PPIL3,corum:351
+Spliceosome,PPWD1,PPWD1,corum:351
+Spliceosome,PRPF19,PRPF19,corum:351
+Spliceosome,PRPF3,PRPF3,corum:351
+Spliceosome,PRPF31,PRPF31,corum:351
+Spliceosome,PRPF4,PRPF4,corum:351
+Spliceosome,PRPF40A,PRPF40A,corum:351
+Spliceosome,PRPF4B,PRPF4B,corum:351
+Spliceosome,PRPF6,PRPF6,corum:351
+Spliceosome,PRPF8,PRPF8,corum:351
+Spliceosome,PUF60,PUF60,corum:351
+Spliceosome,RBM15,RBM15,corum:351
+Spliceosome,RBM17,RBM17,corum:351
+Spliceosome,RBM22,RBM22,corum:351
+Spliceosome,RBM25,RBM25,corum:351
+Spliceosome,RBM39,RBM39 (1),corum:351
+Spliceosome,RBM39,RBM39 (2),corum:351
+Spliceosome,RBM8A,RBM8A,corum:351
+Spliceosome,RNPS1,RNPS1,corum:351
+Spliceosome,SART1,SART1,corum:351
+Spliceosome,SF1,SF1 (1),corum:351
+Spliceosome,SF1,SF1 (2),corum:351
+Spliceosome,SF1,SF1 (3),corum:351
+Spliceosome,SF3A1,SF3A1,corum:351
+Spliceosome,SF3A2,SF3A2,corum:351
+Spliceosome,SF3A3,SF3A3,corum:351
+Spliceosome,SF3B1,SF3B1,corum:351
+Spliceosome,SF3B2,SF3B2,corum:351
+Spliceosome,SF3B3,SF3B3,corum:351
+Spliceosome,SF3B4,SF3B4,corum:351
+Spliceosome,SF3B6,SF3B6,corum:351
+Spliceosome,SLU7,SLU7,corum:351
+Spliceosome,SMNDC1,SMNDC1,corum:351
+Spliceosome,SMU1,SMU1,corum:351
+Spliceosome,SNRNP200,SNRNP200,corum:351
+Spliceosome,SNRNP27,SNRNP27,corum:351
+Spliceosome,SNRNP40,SNRNP40,corum:351
+Spliceosome,SNRNP70,SNRNP70,corum:351
+Spliceosome,SNRPA,SNRPA,corum:351
+Spliceosome,SNRPA1,SNRPA1,corum:351
+Spliceosome,SNRPB,SNRPB/SNRPN/SNURF,corum:351
+Spliceosome,SNRPB2,SNRPB2,corum:351
+Spliceosome,SNRPC,SNRPC,corum:351
+Spliceosome,SNRPD1,SNRPD1,corum:351
+Spliceosome,SNRPD2,SNRPD2,corum:351
+Spliceosome,SNRPD3,SNRPD3,corum:351
+Spliceosome,SNRPE,SNRPE,corum:351
+Spliceosome,SNRPF,SNRPF,corum:351
+Spliceosome,SNRPG,SNRPG,corum:351
+Spliceosome,SNU13,SNU13,corum:351
+Spliceosome,SNW1,SNW1,corum:351
+Spliceosome,SPEN,SPEN,corum:351
+Spliceosome,SRRM1,SRRM1,corum:351
+Spliceosome,SRRM2,SRRM2,corum:351
+Spliceosome,SRRT,SRRT,corum:351
+Spliceosome,SRSF1,SRSF1,corum:351
+Spliceosome,SRSF11,SRSF11,corum:351
+Spliceosome,SRSF2,SRSF2,corum:351
+Spliceosome,SRSF3,SRSF3,corum:351
+Spliceosome,SRSF4,SRSF4,corum:351
+Spliceosome,SRSF5,SRSF5,corum:351
+Spliceosome,SRSF6,SRSF6,corum:351
+Spliceosome,SRSF7,SRSF7,corum:351
+Spliceosome,SRSF9,SRSF9,corum:351
+Spliceosome,SYF2,SYF2,corum:351
+Spliceosome,TCERG1,TCERG1,corum:351
+Spliceosome,TFIP11,TFIP11,corum:351
+Spliceosome,THOC1,THOC1,corum:351
+Spliceosome,THOC2,THOC2,corum:351
+Spliceosome,THOC3,THOC3,corum:351
+Spliceosome,THOC5,THOC5,corum:351
+Spliceosome,THOC6,THOC6,corum:351
+Spliceosome,THOC7,THOC7,corum:351
+Spliceosome,TRA2B,TRA2B,corum:351
+Spliceosome,U2AF1,U2AF1/U2AF1L5,corum:351
+Spliceosome,U2AF2,U2AF2,corum:351
+Spliceosome,U2SURP,U2SURP,corum:351
+Spliceosome,USP39,USP39,corum:351
+Spliceosome,KIAA1429,VIRMA,corum:351
+Spliceosome,WBP11,WBP11,corum:351
+Spliceosome,WTAP,WTAP,corum:351
+Spliceosome,XAB2,XAB2,corum:351
+Spliceosome,ZNF207,ZNF207,corum:351
+Spliceosome,C19orf43,,corum:351
+Spliceosome,CFAP20,,corum:351
+Spliceosome,CPSF6,,corum:351
+Spliceosome,FNBP3,,corum:351
+Spliceosome,MAGOH,,corum:351
+Spliceosome,MOV10,,corum:351
+Spliceosome,PPIL2,,corum:351
+Spliceosome,PPM1G,,corum:351
+Spliceosome,PRPF18,,corum:351
+Spliceosome,TXNL4A,,corum:351
+Splicing-dependent exon junction complex,REF,ALYREF (1),doi:10.1093/emboj/19.24.6860
+Splicing-dependent exon junction complex,REF,ALYREF (2),doi:10.1093/emboj/19.24.6860
+Splicing-dependent exon junction complex,DEK,DEK,doi:10.1093/emboj/19.24.6860
+Splicing-dependent exon junction complex,Y14,RBM8A,doi:10.1093/emboj/19.24.6860
+Splicing-dependent exon junction complex,RNPS1,RNPS1,doi:10.1093/emboj/19.24.6860
+Splicing-dependent exon junction complex,Srm160,SRRM1,doi:10.1093/emboj/19.24.6860
+TFIID,TAF1,TAF1,doi:10.1016/j.tibs.2017.09.001
+TFIID,TAF10,TAF10,doi:10.1016/j.tibs.2017.09.001
+TFIID,TAF11,TAF11,doi:10.1016/j.tibs.2017.09.001
+TFIID,TAF12,TAF12,doi:10.1016/j.tibs.2017.09.001
+TFIID,TAF13,TAF13,doi:10.1016/j.tibs.2017.09.001
+TFIID,TAF2,TAF2 (1),doi:10.1016/j.tibs.2017.09.001
+TFIID,TAF2,TAF2 (2),doi:10.1016/j.tibs.2017.09.001
+TFIID,TAF3,TAF3,doi:10.1016/j.tibs.2017.09.001
+TFIID,TAF4,TAF4,doi:10.1016/j.tibs.2017.09.001
+TFIID,TAF4B,TAF4B,doi:10.1016/j.tibs.2017.09.001
+TFIID,TAF5,TAF5,doi:10.1016/j.tibs.2017.09.001
+TFIID,TAF6,TAF6,doi:10.1016/j.tibs.2017.09.001
+TFIID,TAF7,TAF7,doi:10.1016/j.tibs.2017.09.001
+TFIID,TAF8,TAF8,doi:10.1016/j.tibs.2017.09.001
+TFIID,TAF9,TAF9,doi:10.1016/j.tibs.2017.09.001
+TFIID,TAF9B,TAF9B,doi:10.1016/j.tibs.2017.09.001
+TFIID,TBP,TBP/TBPL2,doi:10.1016/j.tibs.2017.09.001
+THO,Thoc1,THOC1,doi:10.1093/nar/gks1188
+THO,Thoc2,THOC2,doi:10.1093/nar/gks1188
+THO,Tex1,THOC3,doi:10.1093/nar/gks1188
+THO,Thoc5,THOC5,doi:10.1093/nar/gks1188
+THO,Thoc6,THOC6,doi:10.1093/nar/gks1188
+THO,Thoc7,THOC7,doi:10.1093/nar/gks1188
+TREX,Aly,ALYREF (1),doi:10.1093/nar/gks1188
+TREX,Aly,ALYREF (2),doi:10.1093/nar/gks1188
+TREX,UAP56,DDX39B,doi:10.1093/nar/gks1188
+TREX,Thoc1,THOC1,doi:10.1093/nar/gks1188
+TREX,Thoc2,THOC2,doi:10.1093/nar/gks1188
+TREX,Tex1,THOC3,doi:10.1093/nar/gks1188
+TREX,Thoc5,THOC5,doi:10.1093/nar/gks1188
+TREX,Thoc6,THOC6,doi:10.1093/nar/gks1188
+TREX,Thoc7,THOC7,doi:10.1093/nar/gks1188
+TREX-2,CEN2,CETN2,doi:10.1016/j.tibs.2017.09.001
+TREX-2,ENY2,ENY2,doi:10.1016/j.tibs.2017.09.001
+TREX-2,PCID2,PCID2,doi:10.1016/j.tibs.2017.09.001
+TREX-2,DSS1,,doi:10.1016/j.tibs.2017.09.001
+TREX-2,GANP,,doi:10.1016/j.tibs.2017.09.001
+VCB,ELOB,ELOB,doi:10.1126/science.284.5413.455
+VCB,ELOC,ELOC,doi:10.1126/science.284.5413.455
+VCB,VHL,VHL,doi:10.1126/science.284.5413.455
+VHL SCF-like,ELOB,ELOB,doi:10.1073/pnas.190332597
+VHL SCF-like,ELOC,ELOC,doi:10.1073/pnas.190332597
+VHL SCF-like,RBX1,RBX1,doi:10.1073/pnas.190332597
+VHL SCF-like,VHL,VHL,doi:10.1073/pnas.190332597
+VHL SCF-like,CUL2,,doi:10.1073/pnas.190332597
+XPC,CETN2,CETN2,doi:10.1073/pnas.1520104112
+XPC,RAD23A,RAD23A,doi:10.1128/MCB.17.12.6924
+XPC,RAD23B,RAD23B,doi:10.1073/pnas.1520104112
+XPC,XPC,XPC,doi:10.1073/pnas.1520104112
+ZAP3,NF110/45,ILF2,doi:10.1016/j.bbapap.2007.07.015
+ZAP3,NF110/45,ILF3,doi:10.1016/j.bbapap.2007.07.015
+ZAP3,SAM68,KHDRBS1,doi:10.1016/j.bbapap.2007.07.015
+ZAP3,CIA,NCOA5,doi:10.1016/j.bbapap.2007.07.015
+ZAP3,hnRP-G,RBMX,doi:10.1016/j.bbapap.2007.07.015
+ZAP3,ZAP3,YLPM1 (1),doi:10.1016/j.bbapap.2007.07.015
+ZAP3,ZAP3,YLPM1 (2),doi:10.1016/j.bbapap.2007.07.015
+ZAP3,ZAP3,YLPM1 (3),doi:10.1016/j.bbapap.2007.07.015
